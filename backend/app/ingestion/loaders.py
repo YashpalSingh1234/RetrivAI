@@ -117,3 +117,4 @@ def load_document_bytes(content: bytes, filename: str) -> dict:
         "text": full_text,
         "pages": pages,
     }
+  
